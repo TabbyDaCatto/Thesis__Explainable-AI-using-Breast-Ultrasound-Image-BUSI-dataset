@@ -1,0 +1,13 @@
+Model,Test Accuracy (%),Macro F1-Score,XAI Method,Inference Latency (ms),XAI Latency (ms/scan),Total Clinical Pipeline (ms),Pointing Game Acc (%),Lesion Energy Ratio (%)
+ResNet50,82.91,0.8204,Grad-CAM,8.16,21.85,30.01,45.68,35.08
+ResNet50,82.91,0.8204,Integrated Gradients,8.16,342.1,350.26,64.2,28.82
+ResNet50,82.91,0.8204,DeepLIFT,8.16,49.23,57.39,61.73,29.68
+ConvNeXt,88.89,0.8859,Grad-CAM,6.72,27.56,34.28,34.88,21.33
+ConvNeXt,88.89,0.8859,Integrated Gradients,6.72,441.97,448.69,63.95,27.51
+ConvNeXt,88.89,0.8859,DeepLIFT,6.72,26.79,33.51,63.95,27.85
+ViT,84.62,0.8404,Grad-CAM,15.97,45.0,60.97,10.0,15.95
+ViT,84.62,0.8404,Integrated Gradients,15.97,1429.45,1445.42,50.0,29.14
+ViT,84.62,0.8404,DeepLIFT,15.97,81.04,97.02,38.75,24.52
+Swin,88.03,0.8724,Grad-CAM,14.64,43.89,58.53,39.76,13.29
+Swin,88.03,0.8724,Integrated Gradients,14.64,559.22,573.86,56.63,28.75
+Swin,88.03,0.8724,DeepLIFT,14.64,53.07,67.71,46.99,24.64

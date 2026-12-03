@@ -1,0 +1,13 @@
+Model,XAI Method,Tumors Audited,Pointing Game Acc (%),Lesion Energy Ratio (%),Cheater Cases (Misses)
+ResNet50,Grad-CAM,81,45.68,35.08,44
+ResNet50,Integrated Gradients,81,64.2,28.82,29
+ResNet50,DeepLIFT,81,61.73,29.68,31
+ConvNeXt,Grad-CAM,86,34.88,21.33,56
+ConvNeXt,Integrated Gradients,86,63.95,27.51,31
+ConvNeXt,DeepLIFT,86,63.95,27.85,31
+ViT,Grad-CAM,80,10.0,15.95,72
+ViT,Integrated Gradients,80,50.0,29.14,40
+ViT,DeepLIFT,80,38.75,24.52,49
+Swin,Grad-CAM,83,39.76,13.29,50
+Swin,Integrated Gradients,83,56.63,28.75,36
+Swin,DeepLIFT,83,46.99,24.64,44

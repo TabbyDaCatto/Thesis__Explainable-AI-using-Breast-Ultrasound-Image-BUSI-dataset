@@ -1,0 +1,5 @@
+Model,Test Accuracy (%),Macro F1-Score,Weighted F1-Score
+ResNet50,82.91,0.8204,0.8307
+ConvNeXt,88.89,0.8859,0.8893
+ViT,84.62,0.8404,0.8439
+Swin,88.03,0.8724,0.8793

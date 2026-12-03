@@ -1,0 +1,5 @@
+Model,Healthy Scans Audited,Diagnostic Flip Rate (%),Normal Conf Drop (%),Malignant Conf Surge (%),Grad-CAM Fake Energy (%),IG Fake Energy (%),DeepLIFT Fake Energy (%)
+ResNet50,16,6.25,97.1% -> 92.8%,1.5% -> 5.5%,27.32,37.42,32.24
+ConvNeXt,18,16.67,97.7% -> 80.0%,0.6% -> 7.1%,14.29,26.83,19.58
+ViT,19,0.0,97.9% -> 97.5%,0.3% -> 1.9%,12.49,8.69,6.63
+Swin,20,5.0,99.8% -> 91.7%,0.1% -> 3.1%,18.52,18.59,16.37
